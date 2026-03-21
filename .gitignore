@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# 虚拟环境
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 临时文件
+*.tmp
+*.log
+*.bak
+*.orig
+packages_offline.tar.gz
+*.run
+
+# 下载目录
+downloads/
+
+# 测试文件
+test_*.py
+check_tar.py
+
+# 文档
+BUILD_FIX_SUMMARY.md
+OFFLINE_PREPARE.md
+README_PYTHON311.md
+
+# Windows
+Thumbs.db
+desktop.ini

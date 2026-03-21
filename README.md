@@ -493,31 +493,31 @@ PySide6 not found, install with: pip install PySide6
 
 ### 在线安装包
 - **文件名**: `ipset-online-installer-1.0.0.run`
-- **大小**: 20.95 KB
-- **下载地址**: `downloads/ipset-online-installer-1.0.0.run`
-- **MD5**: `5b18f2e15db74c7a8b3b1ff1625b0e62`
+- **大小**: 27.96 KB
+- **下载地址**: [GitHub Releases](https://github.com/fqch1981/ipset/releases/latest)
+- **MD5**: `8FEB8BC9DCCE6F4D2593897A71199C74`
 - **说明**: 推荐使用，安装时自动下载依赖，文件极小
 
 ### 离线安装包
 - **文件名**: `ipset-offline-installer-1.0.0.run`
-- **大小**: 21.59 KB
-- **下载地址**: `downloads/ipset-offline-installer-1.0.0.run`
-- **MD5**: `3b7c4e6398acecba4370f916f92f7b33`
-- **说明**: 基础离线安装包，当前版本不包含依赖包，需要手动准备
+- **大小**: 279.93 MB
+- **下载地址**: [GitHub Releases](https://github.com/fqch1981/ipset/releases/latest)
+- **MD5**: `8557DE2CC823110F37CE9025E7B39C81`
+- **说明**: 包含 Python 3.11 源码，无需联网即可安装
 
 ### 便携版
 - **文件名**: `ipset-portable-1.0.0.tar.gz`
-- **大小**: 17.76 KB
-- **下载地址**: `downloads/ipset-portable-1.0.0.tar.gz`
-- **MD5**: `0850973ad33e1acf2c9bfcb0bea7ca98`
+- **大小**: 24.72 KB
+- **下载地址**: [GitHub Releases](https://github.com/fqch1981/ipset/releases/latest)
+- **MD5**: `49328795B955135101007C33D068378E`
 - **说明**: 无需安装，解压即用，适合临时测试
 
 ### 离线便携版
 - **文件名**: `ipset-portable-offline-1.0.0.tar.gz`
-- **大小**: 17.90 KB
-- **下载地址**: `downloads/ipset-portable-offline-1.0.0.tar.gz`
-- **MD5**: `c848217f946d413094745d403f089fed`
-- **说明**: 便携版，包含离线安装脚本，当前版本不包含依赖包
+- **大小**: 279.92 MB
+- **下载地址**: [GitHub Releases](https://github.com/fqch1981/ipset/releases/latest)
+- **MD5**: `D982EEE119ED3DA25D73AB36DAC0CBB9`
+- **说明**: 便携版，包含 Python 3.11 源码，无需联网
 
 > **注意**:
 > - 所有安装包已生成并放在 `downloads` 目录中
